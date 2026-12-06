@@ -1,15 +1,15 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>MenuBarGuard</title>
+        <title>MenuBarGap</title>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Sun, 06 Dec 2026 12:29:37 +0900</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.5.0</title>
+            <pubDate>Sun, 06 Dec 2026 20:51:41 +0900</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/AUinGit/MenuBarGuard/releases/download/v0.4.0/MenuBarGuard-0.4.0.zip" length="1168973" type="application/octet-stream" sparkle:edSignature="KPajpCyImFBYczeBONFcqOrNJnLcS0tz0Xod12g4tVanx1UP8t7kfUOpYOUy8IxSn7rmEucf8g3vm3Y87rFRCA=="/>
+            <enclosure url="https://github.com/AUinGit/MenuBarGap/releases/download/v0.5.0/MenuBarGap-0.5.0.zip" length="1167461" type="application/octet-stream" sparkle:edSignature="F/rMCFCOeTLmDS1IkQEr8jU6rS+IoUsRazQapjrbvoG8tS1RLnLfK3fTyhXXO0gc85Uvmr640qOwNk5hE1PDBA=="/>
         </item>
     </channel>
 </rss>
